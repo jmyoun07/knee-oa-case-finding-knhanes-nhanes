@@ -109,6 +109,6 @@ benchmark steps were not rerun in that check; their published outputs are in
 Python 3.11 with the packages in `requirements.txt`. Seeds are fixed in the scripts
 (20260720 onwards), so repeated runs reproduce the published values.
 
-## Licence
+## License
 
 MIT, see `LICENSE`. The survey data remain governed by the terms of the source agencies.
