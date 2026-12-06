@@ -1,0 +1,49 @@
+=== PRIMARY TARGET: activity-limiting knee osteoarthritis ===
+  Korea          n= 7765 ev= 314 wprev= 3.01%  AUROC 0.8975 (0.875-0.918)  AUPRC 0.281  Brier 0.0265
+                 mean predicted 1.24%  O:E 2.420 (2.15-2.71)  slope 1.105 (1.00-1.22)
+  United States  n= 3819 ev= 186 wprev= 3.98%  AUROC 0.8475 (0.827-0.868)  AUPRC 0.187  Brier 0.0362
+                 mean predicted 2.05%  O:E 1.944 (1.72-2.19)  slope 0.714 (0.64-0.79)
+
+=== RECALIBRATION (intercept only, estimated out of sample) ===
+  Korea          correction +1.0110 log-odds   after update: O:E 0.998  slope 1.101  AUROC 0.8975
+  United States  correction +0.8339 log-odds   after update: O:E 1.001  slope 0.713  AUROC 0.8473
+
+=== RISK STRATA (recalibrated) ===
+  Korea
+      0.0-1%     n= 3562   53.3% of adults  observed  0.23%  holds   4.0% of cases
+      1.0-2%     n= 1626   20.5% of adults  observed  1.49%  holds  10.1% of cases
+      2.5-5%     n= 1086   11.9% of adults  observed  2.69%  holds  10.6% of cases
+      5.0-10%    n=  728    7.5% of adults  observed  7.51%  holds  18.6% of cases
+      10.0-20%   n=  431    4.1% of adults  observed 19.36%  holds  26.2% of cases
+      20.0-100%  n=  332    2.9% of adults  observed 31.87%  holds  30.5% of cases
+      top decile observed 24.3% (holds 57.3% of cases); bottom half 0.27%
+  United States
+      0.0-1%     n= 1850   54.1% of adults  observed  0.49%  holds   6.7% of cases
+      1.0-2%     n=  657   16.4% of adults  observed  2.66%  holds  11.0% of cases
+      2.5-5%     n=  454   10.7% of adults  observed  6.44%  holds  17.3% of cases
+      5.0-10%    n=  344    7.9% of adults  observed  6.86%  holds  13.7% of cases
+      10.0-20%   n=  282    6.1% of adults  observed 14.96%  holds  23.0% of cases
+      20.0-100%  n=  232    4.7% of adults  observed 23.82%  holds  28.4% of cases
+      top decile observed 19.7% (holds 39.7% of cases); bottom half 0.55%
+
+=== OPERATING CHARACTERISTICS (recalibrated) ===
+  Korea
+      sens 70%: thr  6.64%  sens  70.3%  spec  90.8%  PPV  19.3%  NPV  99.0%  assessed 110/1000  NNA  5.2
+      sens 80%: thr  3.53%  sens  80.3%  spec  82.0%  PPV  12.1%  NPV  99.3%  assessed 199/1000  NNA  8.2
+      sens 90%: thr  2.10%  sens  90.4%  spec  72.0%  PPV   9.1%  NPV  99.6%  assessed 299/1000  NNA 11.0
+  United States
+      sens 70%: thr  4.33%  sens  70.4%  spec  81.2%  PPV  13.4%  NPV  98.5%  assessed 209/1000  NNA  7.4
+      sens 80%: thr  3.59%  sens  80.0%  spec  78.6%  PPV  13.4%  NPV  99.0%  assessed 238/1000  NNA  7.5
+      sens 90%: thr  1.48%  sens  90.3%  spec  63.0%  PPV   9.2%  NPV  99.4%  assessed 391/1000  NNA 10.9
+
+=== SUBGROUPS (primary target) ===
+  Korea
+      Men         n= 3350 ev=  48  AUROC 0.8552 (0.794-0.915)
+      Women       n= 4415 ev= 266  AUROC 0.8846 (0.861-0.907)
+      Age 40-59   n= 4089 ev=  29  AUROC 0.8242 (0.743-0.908)
+      Age 60-79   n= 3676 ev= 285  AUROC 0.8431 (0.820-0.865)
+  United States
+      Men         n= 1714 ev=  62  AUROC 0.8629 (0.835-0.888)
+      Women       n= 2105 ev= 124  AUROC 0.8388 (0.820-0.859)
+      Age 40-59   n= 1642 ev=  50  AUROC 0.8580 (0.821-0.893)
+      Age 60-79   n= 2177 ev= 136  AUROC 0.8174 (0.793-0.839)

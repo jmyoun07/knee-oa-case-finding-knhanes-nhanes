@@ -1,0 +1,50 @@
+=== KNHANES DEVELOPMENT COHORT, REBUILT FROM RAW SPSS ===
+adults 40-79                        12720   [published 12,720]
+target items observed               11459   [published 11,459]
+development events                    184   [published 184]
+weighted prevalence                1.0917%  [published 1.09%]
+
+--- weighted case mix [published] ---
+  age        56.3280   [56.3300]
+  bmi        24.3121   [24.3100]
+  waist      85.4413   [85.4400]
+  srh         2.8817   [2.8820]
+  ncomorb     0.1131   [0.1130]
+  male        0.4893   [0.4893]
+  active      0.1623   [0.1623]
+  edu low      0.2444   [0.2444]
+  edu middle   0.3560   [0.3560]
+  edu high     0.3995   [0.3995]
+
+--- predictor missingness %% [published] ---
+  bmi         0.846%   [0.846%]
+  waist       0.471%   [0.471%]
+  active      0.079%   [0.079%]
+  edu         0.166%   [0.166%]
+  srh         0.000%   [0.000%]
+  ncomorb     0.000%   [0.000%]
+
+--- frozen equation applied in-sample (apparent) ---
+  weighted AUROC          0.9118   [published out-of-fold 0.906]
+  weighted mean predicted 0.01211   [published out-of-fold 0.01219]
+
+=== KOREAN MOBILITY TARGET (HINT-8 stair-climbing item, LQ_1HT) ===
+LQ_1HT is a 4-level item; 1 = best, 4 = worst (HINT-8 convention).
+Available in 2019 and 2021; not fielded in 2020.
+
+  year |  cohort n | LQ_1HT observed | level 3 | level 4 | 3+4  | weighted prev
+   19  |    4050   |       4038      |   317   |    48   |  365 | 7.22%
+   20  |    3676   |        0        |    -    |    -    |   -  |      -
+   21  |    3733   |       3727      |   367   |    35   |  402 | 8.60%
+
+  pooled 2019+2021: n = 7765, events = 767, weighted prevalence 7.92%
+  [NHANES comparison: n = 3,819, events = 410, weighted prevalence 8.90%]
+
+--- monotonicity check across LQ_1HT levels (direction of the scale) ---
+  level |    n | mean age | mean SRH | %% OA dx | %% activity-limited | %% men
+    1   | 4077 |    55.5  |   2.65   |    5.6% |         3.2%       |  50.3%
+    2   | 2921 |    60.9  |   3.07   |   19.3% |        10.5%       |  37.0%
+    3   |  684 |    66.2  |   3.67   |   40.5% |        31.4%       |  29.2%
+    4   |   83 |    66.3  |   3.87   |   44.6% |        38.6%       |  20.5%
+
+saved -> kn_cohort.parquet (n=11459)

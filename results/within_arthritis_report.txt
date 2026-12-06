@@ -1,0 +1,18 @@
+whole cohort: 3819 adults, 186 cases, 39.8 cases per 1,000
+
+=== AMONG ADULTS WHO ALREADY REPORT AN ARTHRITIS DIAGNOSIS ===
+  n = 1403 (33.4% of adults, 334 per 1,000)
+  cases among them: 186 (11.9% of this group; 100% of all cases)
+  model AUROC within this group: 0.769 (95% CI 0.741-0.798)
+
+=== SAME BUDGET, THREE WAYS (per 1,000 adults in the whole population) ===
+  budget 10% of adults (100 assessed per 1,000):
+     model, whole population                19.4 cases per 1,000
+     model, within arthritis-diagnosed      25.7 cases per 1,000  (PPV 25.7%)
+     arthritis-diagnosed, unranked          11.9 cases per 1,000
+  budget 20% of adults (200 assessed per 1,000):
+     model, whole population                27.1 cases per 1,000
+     model, within arthritis-diagnosed      36.4 cases per 1,000  (PPV 18.2%)
+     arthritis-diagnosed, unranked          23.8 cases per 1,000
+
+  assess ALL arthritis-diagnosed (334 per 1,000): 39.8 cases per 1,000 (PPV 11.9%)

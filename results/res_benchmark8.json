@@ -1,0 +1,91 @@
+{
+ "Logistic regression": {
+  "final_hp": null,
+  "internal_auroc": 0.9066217607311381,
+  "internal_auprc": 0.1289245790287981,
+  "external_auroc": 0.8471656167823063,
+  "external_auprc": 0.1865386485507517,
+  "external_brier": 0.036259964285655685,
+  "external_oe": 1.998035263212196,
+  "external_slope": 0.6997052055837235,
+  "seconds": 5.318986892700195
+ },
+ "Ridge logistic regression": {
+  "final_hp": 1.0,
+  "internal_auroc": 0.9066641517898465,
+  "internal_auprc": 0.12923112866375272,
+  "external_auroc": 0.8474637074078353,
+  "external_auprc": 0.1868569071837544,
+  "external_brier": 0.03619311626201386,
+  "external_oe": 1.9441654353776305,
+  "external_slope": 0.7142359161712827,
+  "seconds": 76.89774990081787
+ },
+ "Elastic net logistic regression": {
+  "final_hp": 1.0,
+  "internal_auroc": 0.9069398488825429,
+  "internal_auprc": 0.12912256415749876,
+  "external_auroc": 0.8474277322137499,
+  "external_auprc": 0.1870345679637465,
+  "external_brier": 0.03618139836015611,
+  "external_oe": 1.9533474730066263,
+  "external_slope": 0.7126578016241766,
+  "seconds": 65.85355234146118
+ },
+ "k-nearest neighbours": {
+  "final_hp": 100.0,
+  "internal_auroc": 0.8791206946848902,
+  "internal_auprc": 0.09577652732173228,
+  "external_auroc": 0.8260633469177531,
+  "external_auprc": 0.17869666515345872,
+  "external_brier": 0.03600041758762681,
+  "external_oe": 1.8190815514334817,
+  "external_slope": 0.11451963271410887,
+  "seconds": 165.11896300315857
+ },
+ "Support vector machine": {
+  "final_hp": "C=1, gamma=0.05",
+  "internal_auroc": 0.771102874450844,
+  "internal_auprc": 0.06916176323339662,
+  "external_auroc": 0.6479498607208901,
+  "external_auprc": 0.13641108940227684,
+  "external_brier": 0.04095857043292249,
+  "external_oe": 1.4806546906939844,
+  "external_slope": 0.33944238379454106,
+  "seconds": 1163.0196709632874,
+  "retuned": true
+ },
+ "Random forest": {
+  "final_hp": 50.0,
+  "internal_auroc": 0.894292487606918,
+  "internal_auprc": 0.11626214745761099,
+  "external_auroc": 0.8144681834350989,
+  "external_auprc": 0.1621745113021933,
+  "external_brier": 0.03630845002686926,
+  "external_oe": 1.6941069893686287,
+  "external_slope": 1.0281935671930607,
+  "seconds": 498.8727843761444
+ },
+ "Gradient boosting": {
+  "final_hp": 7.0,
+  "internal_auroc": 0.8992848393574684,
+  "internal_auprc": 0.11351034117674637,
+  "external_auroc": 0.798901549916603,
+  "external_auprc": 0.15337656091035345,
+  "external_brier": 0.038051665969327124,
+  "external_oe": 2.141111067455229,
+  "external_slope": 0.46530119478437004,
+  "seconds": 174.26654767990112
+ },
+ "Multilayer perceptron": {
+  "final_hp": 16.0,
+  "internal_auroc": 0.905338272973497,
+  "internal_auprc": 0.13172556608041344,
+  "external_auroc": 0.8031674921605543,
+  "external_auprc": 0.1320260053219573,
+  "external_brier": 0.037697012361454826,
+  "external_oe": 3.2804725343949785,
+  "external_slope": 0.5007215599138758,
+  "seconds": 606.9280526638031
+ }
+}

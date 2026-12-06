@@ -1,0 +1,50 @@
+{
+ "Korea": {
+  "all comparators": {
+   "est": 0.6855148268443919,
+   "lo": 0.6477002221566064,
+   "hi": 0.7225717439293599,
+   "ncase": 314,
+   "ncomp": 453
+  },
+  "comparators with another arthritis type": {
+   "est": 0.5289918734900065,
+   "lo": 0.431245881836152,
+   "hi": 0.6301422139248848,
+   "ncase": 314,
+   "ncomp": 29
+  },
+  "comparators with no arthritis at all": {
+   "est": 0.6962204062011778,
+   "lo": 0.6576204031967311,
+   "hi": 0.7347621980531187,
+   "ncase": 314,
+   "ncomp": 424
+  },
+  "func_minus_dx": -0.06290105437936222
+ },
+ "US": {
+  "all comparators": {
+   "est": 0.5206893241167435,
+   "lo": 0.4645479310675883,
+   "hi": 0.5763272849462366,
+   "ncase": 186,
+   "ncomp": 224
+  },
+  "comparators with another arthritis type": {
+   "est": 0.46509856630824375,
+   "lo": 0.39837925627240145,
+   "hi": 0.5304693100358423,
+   "ncase": 186,
+   "ncomp": 120
+  },
+  "comparators with no arthritis at all": {
+   "est": 0.5848325062034739,
+   "lo": 0.519999741521919,
+   "hi": 0.6505389267990074,
+   "ncase": 186,
+   "ncomp": 104
+  },
+  "func_minus_dx": 0.00413005140485867
+ }
+}

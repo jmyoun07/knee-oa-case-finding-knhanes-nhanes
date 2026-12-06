@@ -1,0 +1,12 @@
+=== EIGHT-ALGORITHM BENCHMARK, primary outcome ===
+  algorithm                              internal external (95% CI)        AUPRC   slope   diff from ridge (95% CI)
+  Logistic regression (unpenalised)      0.9066   0.8472 (0.826-0.867)       0.187   0.700   +0.000 (-0.000 to +0.001)
+  Ridge logistic regression (selected)   0.9067   0.8475 (0.827-0.868)       0.187   0.714   reference
+  Elastic net logistic regression        0.9069   0.8474 (0.827-0.868)       0.187   0.713   +0.000 (-0.000 to +0.000)
+  k-nearest neighbours                   0.8791   0.8261 (0.800-0.849)       0.179   0.115   +0.021 (+0.005 to +0.041)
+  Support vector machine (RBF kernel)    0.7711   0.6479 (0.611-0.686)       0.136   0.339   +0.200 (+0.167 to +0.233)
+  Random forest                          0.8943   0.8145 (0.793-0.836)       0.162   1.028   +0.033 (+0.013 to +0.054)
+  Gradient boosting (LightGBM)           0.8993   0.7989 (0.773-0.825)       0.153   0.465   +0.049 (+0.029 to +0.068)
+  Multilayer perceptron                  0.9053   0.8032 (0.780-0.825)       0.132   0.501   +0.044 (+0.029 to +0.060)
+
+ridge reproduction check: internal 0.9067 (published 0.906), external 0.8475 (published 0.8475)

@@ -1,0 +1,29 @@
+=== ARTHRITIS ASCERTAINMENT, adults 40-79 (unweighted counts) ===
+  Korea (n=7765)     any arthritis  1244 (16.0%) | osteoarthritis  1108 (14.3%) | other type  136 ( 1.8%)
+  US    (n=3819)     any arthritis  1403 (36.7%) | osteoarthritis   930 (24.4%) | other type  473 (12.4%)
+
+=== WITHIN SEVERE MOBILITY LIMITATION: can the score identify osteoarthritis? ===
+    (cases = osteoarthritis diagnosed; all individuals already have severe limitation)
+
+  country  comparator group                    case  comp   AUROC (95% CI)
+  Korea    all comparators                      314   453   0.686 (0.648-0.723)
+  Korea    comparators with another arthritis   314    29   0.529 (0.431-0.630)
+  Korea    comparators with no arthritis at a   314   424   0.696 (0.658-0.735)
+
+  US       all comparators                      186   224   0.521 (0.465-0.576)
+  US       comparators with another arthritis   186   120   0.465 (0.398-0.530)
+  US       comparators with no arthritis at a   186   104   0.585 (0.520-0.651)
+
+=== FUNCTIONAL vs DIAGNOSTIC TARGET, same score, each country ===
+  country  target                                   events   wprev  AUROC
+  Korea    mobility disability, any cause              767   7.92%  0.8346
+  Korea    osteoarthritis-attributed mobility disab    314   3.01%  0.8975
+           difference (functional - diagnostic)                     -0.0629
+
+  US       mobility disability, any cause              410   8.90%  0.8516
+  US       osteoarthritis-attributed mobility disab    186   3.98%  0.8475
+           difference (functional - diagnostic)                     +0.0041
+
+=== SCORE AMONG ADULTS WITH NO ARTHRITIS DIAGNOSIS (mobility target) ===
+  Korea    n= 6521  events= 424  AUROC 0.8069
+  US       n= 2416  events= 104  AUROC 0.8648

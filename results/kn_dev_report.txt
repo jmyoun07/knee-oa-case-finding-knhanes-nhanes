@@ -1,0 +1,15 @@
+=== KNHANES internal, development target (n=11459, 184 events) ===
+  AUROC 0.9067  AUPRC 0.1292  Brier 0.01010  O:E 0.895  slope 1.082  mean predicted 1.219%
+
+--- internal risk strata ---
+    0.0-1%     n= 7851   75.3% of adults  observed  0.14%  holds   9.7% of cases
+    1.0-2%     n= 1867   13.8% of adults  observed  1.47%  holds  18.5% of cases
+    2.5-5%     n=  906    5.9% of adults  observed  3.98%  holds  21.6% of cases
+    5.0-10%    n=  473    2.9% of adults  observed  6.99%  holds  18.3% of cases
+    10.0-100%  n=  362    2.1% of adults  observed 16.48%  holds  31.9% of cases
+
+--- internal subgroups ---
+    Men         n= 4978 ev=  33  AUROC 0.9070 (0.860-0.950)
+    Women       n= 6481 ev= 151  AUROC 0.8857 (0.855-0.912)
+    Age 40-59   n= 6022 ev=  18  AUROC 0.8520 (0.754-0.934)
+    Age 60-79   n= 5437 ev= 166  AUROC 0.8446 (0.817-0.872)

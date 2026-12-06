@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.sav
+*.xpt
+*.XPT
+kn_pooled.parquet
+kn_cohort.parquet
+kn_cohort_oof.parquet
+kn_mob_cohort.parquet
+nh_cohort.parquet
+kn_benchmark8.parquet
+nh_benchmark8.parquet
+*.npy
+.DS_Store
