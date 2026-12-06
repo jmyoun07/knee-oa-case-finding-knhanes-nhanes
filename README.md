@@ -2,9 +2,9 @@
 
 Reproducibility package for:
 
-> Kim JJ, Baek S, Youn B-Y. Development and external validation of a machine learning
-> based case-finding model for activity-limiting knee osteoarthritis using KNHANES and
-> NHANES.
+> Kim JJ, Baek S, Youn B-Y. Development and external validation of a machine
+> learning-based case-finding model for activity-limiting knee osteoarthritis using
+> KNHANES and NHANES.
 
 An eight-item model, using no imaging and no laboratory tests, was developed in KNHANES
 2019–2021 (n = 11,459; 184 cases), locked, and applied without refitting to NHANES
