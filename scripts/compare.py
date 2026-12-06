@@ -18,6 +18,10 @@ kn = pd.read_parquet(A + '/kn_mob_cohort.parquet')      # Korea, has LQ_1HT, p_o
 nh = pd.read_parquet(A + '/nh_cohort.parquet')          # US
 nh['y_mob'] = nh.fnq440.isin([3, 4]).astype(int)
 nh['y_oa_mob'] = ((nh.mcq160a == 1) & (nh.mcq195 == 1) & nh.fnq440.isin([3, 4])).astype(int)
+# kn_mob_cohort.parquet carries y_mob but not y_oa_mob, so derive it here with the
+# same definition oa_utility.py uses, and this script then runs on its own.
+if 'y_oa_mob' not in kn.columns:
+    kn['y_oa_mob'] = ((kn.dm2 == 1) & kn.lq1ht.isin([3, 4])).astype(int)
 
 # --- arthritis status, harmonised ---
 # Korea: DM1_dg any arthritis; DM2_dg osteoarthritis; DM3_dg rheumatoid
