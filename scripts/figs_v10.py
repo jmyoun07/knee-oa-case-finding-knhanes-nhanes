@@ -216,10 +216,11 @@ for nm, yi in zip(pairs, yy):
         ax.plot(u['auroc'], yi - 0.15, 's', color=US, ms=3.6)
 ax.set_yticks(yy); ax.set_yticklabels(pairs, fontsize=6.2)
 ax.set_ylim(-0.6, len(pairs) - 0.4)
-ax.set_xlim(0.72, 0.98); ax.set_xlabel('AUROC (95% CI)')
+ax.set_xlim(0.74, 0.96); ax.set_xlabel('AUROC (95% CI)')
 ax.plot([], [], 'o', color=KR, ms=3.8, label='Korea')
 ax.plot([], [], 's', color=US, ms=3.6, label='United States')
-ax.legend(fontsize=5.8, frameon=False, loc='lower left')
+ax.legend(fontsize=5.4, frameon=False, loc='lower right', handlelength=1.0,
+          labelspacing=0.3, borderpad=0.1, handletextpad=0.4)
 title(ax, 'C  Subgroups')
 
 fig.savefig(OUT + '/figure_3_performance.png', dpi=600)
@@ -249,10 +250,10 @@ plt.close(fig)
 # Both panels get the same frame (width PW5, height PH5) and the same row
 # pitch of 1.0 on a shared y range, so the two read as an even pair.
 fig = plt.figure(figsize=(7.2, 3.0))
-PW5, PH5, PB5 = 0.225, 0.640, 0.250
+PW5, PH5, PB5 = 0.270, 0.640, 0.250
 YLIM = (-0.6, 2.4)
 
-ax = fig.add_axes([0.250, PB5, PW5, PH5])
+ax = fig.add_axes([0.235, PB5, PW5, PH5])
 rows = [('Activity-limiting knee\nosteoarthritis (primary)', 0.898, 0.875, 0.918,
          0.848, 0.827, 0.868),
         ('Activity-limiting mobility\ndisability, any cause', 0.835, 0.816, 0.853,
@@ -273,7 +274,7 @@ ax.plot([], [], 's-', color=US, ms=4.2, lw=1.7, label='United States')
 ax.legend(fontsize=6, frameon=False, loc='upper left')
 title(ax, 'A  Performance by outcome')
 
-ax = fig.add_axes([0.730, PB5, PW5, PH5])
+ax = fig.add_axes([0.650, PB5, PW5, PH5])
 contrasts = [('vs another\narthritis type', 'comparators with another arthritis type'),
              ('vs no arthritis\nat all', 'comparators with no arthritis at all')]
 # Evenly placed at one third and two thirds of the same y range, one unit
